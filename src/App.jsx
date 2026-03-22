@@ -100,7 +100,9 @@ function App() {
 	return (
 		<main className="h-screen w-full  flex md:flex-row flex-col justify-center items-center bg-emerald-50  overflow-x-hidden md:px-12 p-5">
 			<audio src="/audio/takbir(1).MP3" ref={laguRef} className="hidden" preload="auto" />
-			<section id="3d" ref={objRef} className="flex-1 h-full order-2 md:order-1 cursor-pointer" onClick={handleClickBedug}></section>
+			<section id="3d" ref={objRef} className="flex-1 h-full order-2 md:order-1 cursor-pointer relative" onClick={handleClickBedug}>
+				<p className="px-4 py-2 absolute bottom-6 left-1/2 -translate-x-1/2 bg-emerald-100 rounded-xl text-emerald-900 text-sm shadow-md">Klik buat mainin bedugnya 🥁</p>
+			</section>
 			<section className="flex-1 text-center order-1 md:order-2  shadow-xl overflow-hidden rounded-md relative text-slate-800 bg-white h-fit">
 				<div className="h-56 w-full overflow-hidden flex items-center">
 					<img src="/bg.jpg" alt="Foto oleh Daniel Olah di Unsplash" className="w-full " />
