@@ -1,4 +1,4 @@
-import { useState, useRef, useEffect } from "react";
+import { useRef, useEffect } from "react";
 import "./App.css";
 import * as THREE from "three";
 
@@ -100,17 +100,19 @@ function App() {
 	return (
 		<main className="h-screen w-full  flex md:flex-row flex-col justify-center items-center bg-emerald-50  overflow-x-hidden md:px-12 p-5">
 			<audio src="/audio/takbir(1).MP3" ref={laguRef} className="hidden" preload="auto" />
-			<section id="3d" ref={objRef} className="flex-1 h-full order-2 md:order-1 cursor-pointer relative" onClick={handleClickBedug}>
-				<p className="px-4 py-2 absolute bottom-6 left-1/2 -translate-x-1/2 bg-emerald-100 rounded-xl text-emerald-900 text-sm shadow-md">Klik buat mainin bedugnya 🥁</p>
+			<section id="3d" ref={objRef} className="flex-1 w-full h-full order-2 md:order-1 cursor-pointer relative " onClick={handleClickBedug}>
+				<div className="absolute left-0 right-0 bottom-5 flex justify-center items-center">
+					<p className="p-3 w-fit   bg-emerald-100 rounded-xl text-emerald-900 text-sm shadow-md">Klik buat mainin bedugnya 🥁</p>
+				</div>
 			</section>
 			<section className="flex-1 text-center order-1 md:order-2  shadow-xl overflow-hidden rounded-md relative text-slate-800 bg-white h-fit">
-				<div className="h-56 w-full overflow-hidden flex items-center">
+				<div className="md:h-56 h-20 w-full overflow-hidden flex items-center">
 					<img src="/bg.jpg" alt="Foto oleh Daniel Olah di Unsplash" className="w-full " />
 				</div>
 				<article className="p-8">
-					<h1 className="font-bold text-6xl text-green-900">عِيد مُبَارَك</h1>
-					<h4 className="mt-5">Taqabbalallahu minna wa minkum</h4>
-					<p className="text-sm italic ">Semoga amal ibadah kita selama bulan Ramadhan diterima Allah Subhanahu wa Ta'ala dan dapat menjadi pribadi yang lebih baik & bertaqwa</p>
+					<h1 className="font-bold text-4xl md:text-6xl text-green-900">عِيد مُبَارَك</h1>
+					<h4 className="mt-5 text-sm md:text-base">Taqabbalallahu minna wa minkum</h4>
+					<p className="text-xs italic ">Semoga amal ibadah kita selama bulan Ramadhan diterima Allah Subhanahu wa Ta'ala dan dapat menjadi pribadi yang lebih baik & bertaqwa</p>
 				</article>
 			</section>
 		</main>
